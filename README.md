@@ -193,3 +193,11 @@ Many thanks to:
 - [BigVGAN](https://github.com/NVIDIA/BigVGAN)
 - [Synchformer](https://github.com/v-iashin/Synchformer) 
 - [EDM2](https://github.com/NVlabs/edm2) for the magnitude-preserving VAE network architecture
+
+
+## Maintenance Status
+This repository is maintained on a best-effort basis.
+Response times may be slow. Critical bugs will be prioritized.
+Feature requests may be deferred or closed.
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
