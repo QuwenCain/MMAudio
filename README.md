@@ -201,3 +201,17 @@ Response times may be slow. Critical bugs will be prioritized.
 Feature requests may be deferred or closed.
 ## License
 [![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+
+## Examples
+
+Check out the `examples/` directory for real-world usage:
+
+| Example | Description |
+|---------|-------------|
+| [basic-client](examples/basic-client) | Minimal REST client usage |
+| [spring-boot](examples/spring-boot) | Full Spring Boot integration |
+| [batch-processor](examples/batch-processor) | Async processing with queues |
+| [kubernetes](examples/kubernetes) | Helm chart + manifests |
+
+All examples are runnable: `cd examples/<dir> && ./mvnw spring-boot:run`
